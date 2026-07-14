@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Happy Birthday Sowmya ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCREEN 1: NETFLIX INTRO -->
+<div class="screen" id="s1">
+  <svg class="nfx-n" viewBox="0 0 111 190" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="lg1" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#E50914"/>
+        <stop offset="100%" stop-color="#B81D24"/>
+      </linearGradient>
+      <linearGradient id="lg2" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#B81D24"/>
+        <stop offset="100%" stop-color="#E50914"/>
+      </linearGradient>
+      <linearGradient id="lg3" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#E50914"/>
+        <stop offset="40%" stop-color="#C0141E"/>
+        <stop offset="60%" stop-color="#831010"/>
+        <stop offset="100%" stop-color="#E50914"/>
+      </linearGradient>
+    </defs>
+    <!-- Left bar -->
+    <rect x="0" y="0" width="30" height="190" fill="url(#lg1)"/>
+    <!-- Right bar -->
+    <rect x="81" y="0" width="30" height="190" fill="url(#lg2)"/>
+    <!-- Middle diagonal fill -->
+    <polygon points="30,0 81,0 81,190 30,190" fill="url(#lg3)"/>
+    <!-- Cut top-right triangle → makes the N diagonal -->
+    <polygon points="81,0 30,0 81,155" fill="#000"/>
+    <!-- Cut bottom-left triangle -->
+    <polygon points="30,190 81,190 30,35" fill="#000"/>
+  </svg>
+</div>
+
+<!-- SCREEN 2: WHO'S WATCHING -->
+<div class="screen" id="s2">
+  <h2 class="who-title">Who's Watching?</h2>
+  <div class="profile" onclick="goTo('s3')">
+    <div class="profile-pic">
+<img src="media/profile.jpeg" alt="Sowmya">
+    </div>
+    <div class="profile-name">Sowmya 👑</div>
+  </div>
+</div>
+
+<!-- SCREEN 3: MOVIE DETAIL PAGE -->
+<div class="screen" id="s3">
+  <div class="movie-tag">✦ A Suruchi Original · Season 20</div>
+  <div class="movie-title">HAPPY<br><span>BIRTHDAY</span> 🎂</div>
+  <div class="movie-desc">
+   Every chapter became brighter because you were in it. This story wouldn't be the same without you
+  </div>
+  <button class="watch-btn" onclick="startMovie()">▶ &nbsp;Watch Now</button>
+</div>
+
+<!-- SCREEN 4: FULLSCREEN MOVIE PLAYER (zero UI) -->
+<div class="screen" id="s4">
+  <img id="img-el" src="" alt="">
+  <video id="vid-el" playsinline preload="auto"></video>
+  <div class="vignette"></div>
+</div>
+
+<!-- SCREEN 5: HAPPY ENDING -->
+<div class="screen" id="s5">
+  <div id="confetti"></div>
+  <div class="end-num">20</div>
+  <h2 class="end-title">HAPPY 20TH<br>BIRTHDAY<br><span>SOWMYA ❤️</span></h2>
+  <p class="end-msg">
+   Some stories never truly end.
+They simply become more beautiful with time.
+Thank you for being the best part of mine.
+Here's to countless more memories together.
+The story continues...
+To be continued. ❤️
+  </p>
+  <div class="end-from">— With all my love, Suruchi 🤍</div>
+  <button class="replay-btn" onclick="goTo('s2')">↺ &nbsp;Watch Again</button>
+  <div class="end-footer">Made with <span>❤️</span> by Suruchi · 2025</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
